@@ -59,3 +59,13 @@ Then open `http://localhost:8000`. For installation on an iPhone, use an HTTPS-h
 
 ## Visual asset note
 Current paired visuals are AI-generated photorealistic references, not documentary photographs of real athletes. Before public release, replace them with genuinely photographed exercise media from a source with clear reuse rights and verify each movement. A seemingly free video set was excluded because its publisher says the footage provenance is unknown.
+
+## Version 0.3 — Expanded exercise library and posture options
+
+- The movement library now contains more than 70 movements across chest, back, shoulders, arms, legs, glutes, core and indoor cardio.
+- Marked 20 accessory/corrective drills for pelvic control, trunk, neck and scapular/shoulder work; 14 are in the dedicated corrective group.
+- Added filters for corrective drills, pelvis/low back, neck, and scapula/shoulder.
+- Added Persian and English exercise search.
+- Profile includes pelvic, scapular and neck movement priorities. After the profile symptom screen is explicitly cleared, the plan builder adds a small accessory block to selected sessions; automatic inclusion is withheld when symptoms are reported or the screen is incomplete.
+- Added six paired photo/anatomy visuals for pelvic tilt, dead bug, glute bridge, hip-flexor stretch, chin tuck and wall slide.
+- Corrective drills are not a diagnosis or a treatment for spinal structure. Stop and seek qualified guidance for radiating pain, numbness, tingling, weakness or dizziness.

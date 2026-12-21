@@ -1,4 +1,4 @@
-const CACHE_NAME = 'forma-shell-v5';
+const CACHE_NAME = 'forma-shell-v7';
 const CORE = [
   './',
   './index.html',
@@ -32,6 +32,12 @@ const CORE = [
   './assets/exercises/paired/reverse_lunge_photo_anatomy.webp',
   './assets/exercises/paired/shoulder_press_photo_anatomy.webp',
   './assets/exercises/paired/biceps_curl_photo_anatomy.webp',
+  './assets/exercises/paired/pelvic_tilt_photo_anatomy.webp',
+  './assets/exercises/paired/dead_bug_photo_anatomy.webp',
+  './assets/exercises/paired/glute_bridge_corrective_photo_anatomy.webp',
+  './assets/exercises/paired/hip_flexor_stretch_photo_anatomy.webp',
+  './assets/exercises/paired/chin_tuck_photo_anatomy.webp',
+  './assets/exercises/paired/wall_slide_photo_anatomy.webp',
   './assets/icons/icon-192.png',
   './assets/icons/icon-512.png',
   './assets/icons/icon.svg'
@@ -40,7 +46,7 @@ self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(CORE)).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', event => {
-  event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key !== CACHE_NAME).map(key => caches.delete(key)))).then(() => self.clients.claim()));
+  event.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(key => key.startsWith('forma-shell-') && key !== CACHE_NAME).map(key => caches.delete(key)))).then(() => self.clients.claim()));
 });
 self.addEventListener('fetch', event => {
   if (event.request.method !== 'GET') return;

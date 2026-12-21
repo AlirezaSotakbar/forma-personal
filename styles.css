@@ -39,3 +39,12 @@ html[dir="ltr"] body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',san
  .exercise-card .exercise-body{padding:8px}
  .exercise-card .exercise-actions .btn{font-size:9px;padding:7px 4px}
 }
+
+/* FORMA v0.3 expanded catalogue and posture profile */
+.posture-settings{border:1px solid var(--line);border-radius:14px;padding:12px;background:rgba(16,31,39,.55)}
+.checkline{display:flex;align-items:flex-start;gap:9px;padding:10px 8px;border:1px solid var(--line);border-radius:11px;margin:7px 0;font-size:11px;color:var(--text);line-height:1.6}
+.checkline input{accent-color:var(--mint);width:17px;height:17px;flex:none;margin:1px 0 0}
+.exercise-search{margin:8px 0 10px}
+.exercise-search input{background:#0d171e;border:1px solid #31434d;border-radius:12px;padding:11px 12px;color:var(--text);width:100%;font-size:12px}
+.exercise-card[hidden]{display:none}
+.exercise-card .pill{font-size:8px;padding:3px 6px}
