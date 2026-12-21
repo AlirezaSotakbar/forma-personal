@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b1117" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="FORMA" />
+  <meta name="description" content="Personal fitness and nutrition companion." />
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="assets/icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="assets/icons/icon-192.png" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>FORMA</title>
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <header class="topbar">
+      <div class="brand-wrap">
+        <div class="brand-mark">F</div>
+        <div>
+          <div class="brand-name">FORMA</div>
+          <div class="brand-caption" data-i18n="brandCaption">مربی شخصی تناسب اندام</div>
+        </div>
+      </div>
+      <div class="top-actions">
+        <button id="languageToggle" class="lang-toggle" type="button" aria-label="Change language">EN</button>
+        <button id="settingsBtn" class="icon-btn" type="button" aria-label="Settings">⚙</button>
+      </div>
+    </header>
+
+    <main id="view" class="main-view" aria-live="polite"></main>
+
+    <nav class="bottom-nav" aria-label="Main navigation">
+      <button class="nav-item active" data-page="home" type="button"><span class="nav-icon">⌂</span><span data-i18n="navHome">خانه</span></button>
+      <button class="nav-item" data-page="training" type="button"><span class="nav-icon">✦</span><span data-i18n="navTraining">تمرین</span></button>
+      <button class="nav-item" data-page="food" type="button"><span class="nav-icon">◒</span><span data-i18n="navFood">تغذیه</span></button>
+      <button class="nav-item" data-page="journal" type="button"><span class="nav-icon">▤</span><span data-i18n="navJournal">روزنگار</span></button>
+      <button class="nav-item" data-page="progress" type="button"><span class="nav-icon">⌁</span><span data-i18n="navProgress">پیشرفت</span></button>
+      <button class="nav-item" data-page="coach" type="button"><span class="nav-icon">✧</span><span data-i18n="navCoach">مربی AI</span></button>
+    </nav>
+  </div>
+
+  <div id="modalRoot"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
