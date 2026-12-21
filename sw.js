@@ -1,4 +1,4 @@
-const CACHE_NAME = 'forma-shell-v10';
+const CACHE_NAME = 'forma-shell-v12';
 const CORE = [
   './',
   './index.html',
