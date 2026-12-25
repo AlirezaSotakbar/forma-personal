@@ -5,41 +5,7 @@ html[dir="ltr"] body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',san
 @media(max-width:370px){.main-view{padding:14px 11px}.bottom-nav{padding-left:2px;padding-right:2px}.nav-item{font-size:9px}.nav-item .nav-icon{font-size:18px}.grid-3{gap:6px}.stat-card{padding:11px}.stat-value{font-size:19px}.page-head h1{font-size:21px}}
 .plan-day{padding:10px 0;border-bottom:1px solid rgba(38,54,64,.75)}.plan-day:last-of-type{border-bottom:0}.plan-day-head{display:flex;align-items:center;justify-content:space-between;gap:8px}.plan-day-head strong{display:block;font-size:12px}.plan-day-head small{display:block;font-size:9px;color:var(--muted);margin-top:3px}.plan-ex-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-top:10px}.plan-ex-row{display:flex;align-items:center;gap:7px;min-width:0;background:#0e1920;border:1px solid #263943;border-radius:11px;padding:5px}.plan-ex-row img{width:53px;height:40px;object-fit:contain;background:#ece9e3;border-radius:7px;flex:none}.plan-ex-row span{min-width:0}.plan-ex-row b{display:block;font-size:9px;line-height:1.45;overflow-wrap:anywhere}.plan-ex-row small{display:block;font-size:9px;color:var(--mint);margin-top:2px;direction:ltr;text-align:start}
 
-/* FORMA v0.2 — dual movement reference + target-muscle anatomy */
-.exercise-card-visual{background:#0b1218;padding:8px 8px 0;overflow:hidden}
-.exercise-paired-media{position:relative;overflow:hidden;border-radius:13px;background:#101922;border:1px solid #263944}
-.exercise-paired-media img{display:block;width:100%;aspect-ratio:1.5;object-fit:cover;background:#101922}
-.exercise-paired-media .media-tags{position:absolute;inset:auto 7px 7px 7px;display:flex;justify-content:space-between;gap:6px;pointer-events:none}
-.media-tags span{background:rgba(5,12,17,.86);border:1px solid rgba(160,186,194,.25);border-radius:8px;padding:4px 7px;color:#edf4f3;font-size:8px;backdrop-filter:blur(8px)}
-.exercise-dual-media{display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:stretch}
-.exercise-dual-media figure{min-width:0;margin:0;border:1px solid #263944;border-radius:13px;background:#101922;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
-.exercise-dual-media .exercise-media img{width:100%;height:125px;aspect-ratio:auto;object-fit:contain;background:#e8e7e2;display:block}
-.exercise-dual-media figcaption{font-size:8px;line-height:1.4;color:#a9b7bd;text-align:center;padding:6px 4px;background:#111c24}
-.exercise-dual-media .anatomy-media{background:radial-gradient(ellipse at 50% 42%,#1d2b36,#0d151c 75%);}
 .anatomy-svg{display:block;width:100%;height:125px;padding:4px;}
-.exercise-paired-media.compact img{aspect-ratio:1.5;max-height:116px;object-fit:cover}
-.exercise-dual-media.compact .exercise-media img,.exercise-dual-media.compact .anatomy-svg{height:98px}
-.exercise-dual-media.compact figcaption{font-size:7px;padding:4px 2px}
-.exercise-card .exercise-body{padding:10px}
-.exercise-card .exercise-body h3{font-size:12px;line-height:1.5}
-.exercise-card .exercise-meta{min-height:28px;line-height:1.5}
-.exercise-card .exercise-actions{margin-top:8px}
-.modal .exercise-paired-media{margin-bottom:13px}
-.modal .exercise-paired-media img{aspect-ratio:1.55;max-height:260px;object-fit:cover}
-.modal .exercise-dual-media{margin-bottom:13px}
-.modal .exercise-dual-media .exercise-media img,.modal .exercise-dual-media .anatomy-svg{height:190px}
-.modal .exercise-dual-media figcaption{font-size:10px;padding:8px}
-.modal .anatomy-svg{padding:8px}
-@media(max-width:370px){
- .exercise-grid{gap:8px}
- .exercise-card-visual{padding:6px 6px 0}
- .exercise-dual-media{gap:5px}
- .exercise-dual-media.compact .exercise-media img,.exercise-dual-media.compact .anatomy-svg{height:85px}
- .exercise-paired-media.compact img{max-height:100px}
- .exercise-card .exercise-body{padding:8px}
- .exercise-card .exercise-actions .btn{font-size:9px;padding:7px 4px}
-}
-
 /* FORMA v0.3 expanded catalogue and posture profile */
 .posture-settings{border:1px solid var(--line);border-radius:14px;padding:12px;background:rgba(16,31,39,.55)}
 .checkline{display:flex;align-items:flex-start;gap:9px;padding:10px 8px;border:1px solid var(--line);border-radius:11px;margin:7px 0;font-size:11px;color:var(--text);line-height:1.6}
@@ -109,3 +75,38 @@ button:disabled{opacity:.45;cursor:not-allowed}
 .plan-ex-row{display:flex;align-items:center;gap:8px}
 .plan-ex-row>span{flex:1;min-width:0}
 html[data-theme="light"] .weekly-day,html[data-theme="light"] .micro-details{background:#f7faf9}
+
+/* FORMA v0.9 — training level, timed sessions, notifications and local lock */
+.session-clock{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;margin:10px 0 14px;border:1px solid color-mix(in srgb,var(--mint) 30%,var(--line));border-radius:14px;background:color-mix(in srgb,var(--mint) 8%,var(--panel2));}
+.session-clock strong{font-size:24px;letter-spacing:1px;font-variant-numeric:tabular-nums;color:var(--mint);direction:ltr;}
+.session-clock small{font-size:10px;color:var(--muted);}
+.security-lock{position:fixed;inset:0;z-index:99999;background:rgba(4,9,13,.97);display:grid;place-items:center;padding:20px;backdrop-filter:blur(16px);}
+.security-panel{width:min(100%,360px);padding:26px 22px;border:1px solid var(--line);border-radius:22px;background:var(--panel);text-align:center;box-shadow:0 20px 70px rgba(0,0,0,.4);}
+.security-panel h2{letter-spacing:4px;margin:10px 0}.security-panel p{font-size:12px;line-height:1.9;color:var(--muted);margin:8px 0 18px}.security-panel input{width:100%;padding:13px;border:1px solid var(--line);border-radius:12px;background:var(--panel2);color:var(--text);font-size:20px;text-align:center;letter-spacing:5px;margin:8px 0 12px;}
+.pattern-grid{display:grid;grid-template-columns:repeat(3,54px);gap:12px;justify-content:center;margin:15px auto;}
+.pattern-grid button{width:54px;height:54px;border:1px solid var(--line);border-radius:50%;background:var(--panel2);color:var(--text);font-weight:800;touch-action:manipulation;}
+.pattern-grid button.chosen{background:var(--mint);color:#092019;border-color:var(--mint);box-shadow:0 0 0 4px color-mix(in srgb,var(--mint) 18%,transparent);}
+.setup-pattern{grid-template-columns:repeat(3,42px);gap:8px;margin:10px auto;}
+.setup-pattern button{width:42px;height:42px;font-size:11px;}
+.security-panel .tiny{font-size:9px;line-height:1.7;color:var(--muted);margin-top:14px;}
+.workout-history-entry{border:1px solid var(--line);border-radius:12px;padding:10px;margin:8px 0;background:var(--panel2)}
+.workout-history-entry>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;list-style-position:inside}
+.workout-history-entry>summary span{min-width:0}.workout-history-entry>summary strong{display:block;font-size:12px}.workout-history-entry>summary small{display:block;color:var(--muted);font-size:9px;margin-top:3px}.workout-history-entry>summary b{white-space:nowrap;color:var(--mint);font-size:11px}
+.workout-history-move{padding:8px 4px;border-top:1px solid var(--line);margin-top:7px}.workout-history-move strong{font-size:11px}.workout-history-move small{display:block;font-size:9px;line-height:1.8;color:var(--muted);margin-top:3px}
+.exercise-card{content-visibility:auto;contain-intrinsic-size:320px;}
+
+/* FORMA 0.95 — unified movement system and modern training UX */
+.training-commandbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px;margin:12px 0 16px;border:1px solid color-mix(in srgb,var(--mint) 30%,var(--line));border-radius:20px;background:linear-gradient(125deg,color-mix(in srgb,var(--mint) 13%,var(--panel)),var(--panel) 62%,var(--panel2));box-shadow:0 12px 34px rgba(0,0,0,.12)}
+.training-commandbar>div:first-child{display:flex;flex-direction:column;gap:5px;min-width:0}.command-kicker{display:block;color:var(--mint);font-size:9px;font-weight:900;letter-spacing:1.6px}.training-commandbar strong{font-size:18px;letter-spacing:-.3px}.training-commandbar small{font-size:10px;line-height:1.7;color:var(--muted)}.command-actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}.command-actions .btn{white-space:nowrap}
+.exercise-library-section{scroll-margin-top:84px;margin-top:24px}.library-heading{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:0 0 14px}.library-heading h2{font-size:20px;margin:5px 0 3px;letter-spacing:-.4px}.library-heading p{font-size:10px;color:var(--muted);margin:0;line-height:1.7}.library-count{flex:none;min-width:72px;padding:10px 12px;border:1px solid var(--line);border-radius:14px;background:var(--panel);text-align:center}.library-count strong{display:block;color:var(--mint);font-size:23px;font-variant-numeric:tabular-nums}.library-count small{display:block;color:var(--muted);font-size:8px}
+.library-filter-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:10px 0}.library-filter{display:flex;flex-direction:column;gap:5px;min-width:0}.library-filter>span{font-size:9px;color:var(--muted);font-weight:700}.library-filter select{width:100%;min-width:0;padding:10px 9px;border:1px solid var(--line);border-radius:11px;background:var(--panel2);color:var(--text);font:inherit;font-size:10px}.library-toolbar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:10px 0 14px}.library-toolbar .filter-row{flex:1;min-width:0;overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px;scrollbar-width:thin}.favorite-filter{flex:none;padding:8px 11px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--muted);font:inherit;font-size:9px;font-weight:800}.favorite-filter.active{border-color:var(--gold);color:var(--gold);background:color-mix(in srgb,var(--gold) 10%,var(--panel))}
+.exercise-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.exercise-card{min-width:0;overflow:hidden;border:1px solid var(--line);border-radius:17px;background:var(--panel);box-shadow:0 7px 22px rgba(0,0,0,.07);transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}.exercise-card:active{transform:scale(.99)}.exercise-card-visual{padding:8px;background:linear-gradient(145deg,var(--panel2),var(--panel));border-bottom:1px solid var(--line)}
+.exercise-visual-system{display:grid;grid-template-columns:1.08fr .92fr;gap:7px;align-items:stretch}.exercise-visual-system figure{position:relative;min-width:0;margin:0;overflow:hidden;border:1px solid color-mix(in srgb,var(--line) 85%,transparent);border-radius:11px;background:#e8ecea;display:flex;flex-direction:column;justify-content:space-between}.exercise-visual-main img{display:block;width:100%;height:124px;object-fit:contain;object-position:center;background:#e8ecea;padding:5px}.exercise-visual-main.visual-fallback img{opacity:0}.exercise-visual-system figcaption{padding:5px 4px;background:rgba(9,20,25,.92);color:#eaf1f0;text-align:center;font-size:8px;line-height:1.4}.exercise-visual-anatomy{background:radial-gradient(ellipse at 50% 40%,#223541,#101a21 76%)!important}.exercise-visual-anatomy .anatomy-svg{width:100%;height:124px;padding:5px}.exercise-visual-system.compact .exercise-visual-main img,.exercise-visual-system.compact .exercise-visual-anatomy .anatomy-svg{height:104px}.exercise-visual-system.compact figcaption{font-size:7px;padding:4px 2px}
+.exercise-card .exercise-body{padding:11px 12px 12px}.exercise-card-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:5px}.exercise-level{font-size:8px;font-weight:800;padding:4px 8px;border-radius:99px;background:var(--panel2);color:var(--muted)}.exercise-level.level-beginner{color:#7ac8a7}.exercise-level.level-intermediate{color:#d8b777}.exercise-level.level-advanced{color:#d99691}.exercise-fav{width:29px;height:29px;border:1px solid var(--line);border-radius:9px;background:var(--panel2);color:var(--muted);font-size:17px;line-height:1}.exercise-fav.active{color:var(--gold);border-color:color-mix(in srgb,var(--gold) 55%,var(--line));background:color-mix(in srgb,var(--gold) 10%,var(--panel2))}.exercise-card .exercise-body h3{min-height:36px;margin:5px 0 5px;font-size:12px;line-height:1.55}.exercise-card .exercise-meta{min-height:30px;font-size:9px;line-height:1.6;color:var(--muted)}.exercise-card-tags{display:flex;flex-wrap:wrap;gap:5px;margin:7px 0 9px}.exercise-card-tags span{padding:4px 7px;border-radius:7px;background:var(--panel2);color:var(--muted);font-size:8px}.exercise-card .exercise-actions{display:grid;grid-template-columns:1fr 1fr;gap:6px}.exercise-card .exercise-actions .btn{min-width:0;padding:8px 5px;font-size:9px}.empty-library{grid-column:1/-1;padding:30px 14px;text-align:center;border:1px dashed var(--line);border-radius:15px;color:var(--muted);font-size:11px}
+.plan-ex-row>.exercise-visual-system{width:68px;flex:none}.plan-ex-row .exercise-visual-system .exercise-visual-main img,.plan-ex-row .exercise-visual-system .exercise-visual-anatomy .anatomy-svg{height:44px}.plan-ex-row .exercise-visual-system figcaption{display:none}.plan-ex-row .exercise-visual-system{gap:2px}.active-exercise-thumb{display:block;width:68px;flex:none}.active-exercise-thumb .exercise-visual-system .exercise-visual-main img,.active-exercise-thumb .exercise-visual-system .exercise-visual-anatomy .anatomy-svg{height:42px}.active-exercise-thumb .exercise-visual-system figcaption{display:none}
+html[data-theme="light"] .exercise-card{box-shadow:0 7px 22px rgba(22,45,38,.06)}html[data-theme="light"] .exercise-card-visual{background:linear-gradient(145deg,#edf3f0,#fff)}
+@media(max-width:760px){.exercise-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.training-commandbar{align-items:flex-start;flex-direction:column}.command-actions{width:100%;justify-content:stretch}.command-actions .btn{flex:1}.exercise-library-section{scroll-margin-top:72px}}
+@media(max-width:430px){.exercise-grid{gap:7px}.exercise-card .exercise-body{padding:8px}.exercise-card .exercise-body h3{font-size:11px;min-height:34px}.exercise-visual-system{gap:4px}.exercise-visual-system.compact .exercise-visual-main img,.exercise-visual-system.compact .exercise-visual-anatomy .anatomy-svg{height:88px}.exercise-card-visual{padding:5px}.library-filter-grid{grid-template-columns:1fr 1fr}.library-filter:last-child{grid-column:1/-1}.library-heading h2{font-size:18px}.library-toolbar{align-items:flex-start}.favorite-filter{font-size:8px;padding:7px 8px}.exercise-card .exercise-actions .btn{font-size:8px;padding:7px 3px}}
+/* v0.96 exercise-library refinement */
+.library-sort-row{display:flex;align-items:end;justify-content:space-between;gap:10px;margin:8px 0 12px}.library-sort-row .library-filter{width:min(230px,58%)}.library-sort-row>.btn{min-height:38px;white-space:nowrap}.library-heading{gap:12px}.library-heading p{max-width:48ch}.exercise-card-visual .exercise-visual-system{align-items:stretch}.exercise-card .exercise-card-tags span{line-height:1.35}.exercise-search input{min-height:46px}.exercise-card[hidden]{display:none!important}.empty-library[hidden]{display:none!important}
+@media(max-width:430px){.library-sort-row{align-items:stretch}.library-sort-row .library-filter{width:55%}.library-sort-row>.btn{flex:1;padding:7px 8px;font-size:9px}.library-filter-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.library-filter-grid .library-filter:last-child{grid-column:auto}.library-filter-grid .library-filter:nth-child(4){grid-column:1/-1}}
