@@ -1,9 +1,11 @@
-const CACHE_NAME = 'forma-shell-v18';
+const CACHE_NAME = 'forma-shell-v20';
 const CORE = [
   './',
   './index.html',
   './styles.css',
   './app.js',
+  './forma_v099.js',
+  './forma_ui.js',
   './manifest.webmanifest',
   './assets/exercises/biceps_curl.webp',
   './assets/exercises/dead_bug.webp',
